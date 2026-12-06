@@ -1,0 +1,16 @@
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\bin\Debug\net10.0\Chapter03Workshop.exe
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\bin\Debug\net10.0\Chapter03Workshop.deps.json
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\bin\Debug\net10.0\Chapter03Workshop.runtimeconfig.json
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\bin\Debug\net10.0\Chapter03Workshop.runtimeconfig.dev.json
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\bin\Debug\net10.0\Chapter03Workshop.dll
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\bin\Debug\net10.0\Chapter03Workshop.pdb
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\obj\Debug\net10.0\Chapter03Workshop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\obj\Debug\net10.0\Chapter03Workshop.AssemblyInfoInputs.cache
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\obj\Debug\net10.0\Chapter03Workshop.AssemblyInfo.cs
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\obj\Debug\net10.0\Chapter03Workshop.csproj.CoreCompileInputs.cache
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\obj\Debug\net10.0\Chapter03Workshop.dll
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\obj\Debug\net10.0\refint\Chapter03Workshop.dll
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\obj\Debug\net10.0\Chapter03Workshop.pdb
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\obj\Debug\net10.0\Chapter03Workshop.genruntimeconfig.cache
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\obj\Debug\net10.0\ref\Chapter03Workshop.dll
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop03\Starter\obj\Debug\net10.0\Chapter0.55D560DD.Up2Date
