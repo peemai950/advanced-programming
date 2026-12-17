@@ -1,0 +1,120 @@
+W16 — ผลที่คาดหวัง (ไม่ใช่ผลรันจริง)
+
+CASE 01
+INPUT: 75,82,68,90,79
+
+SCORE SUMMARY
+Valid Count: 5
+Invalid Count: 0
+Sum: 394
+Average: 78.80
+Max: 90
+Min: 68
+Original: 75, 82, 68, 90, 79
+Sorted: 68, 75, 79, 82, 90
+
+CASE 02
+INPUT: 80,90,abc,70
+Invalid score: [abc]
+
+SCORE SUMMARY
+Valid Count: 3
+Invalid Count: 1
+Sum: 240
+Average: 80.00
+Max: 90
+Min: 70
+Original: 80, 90, 70
+Sorted: 70, 80, 90
+
+CASE 03
+INPUT: 100,105,-5,50
+Invalid score: [105]
+Invalid score: [-5]
+
+SCORE SUMMARY
+Valid Count: 2
+Invalid Count: 2
+Sum: 150
+Average: 75.00
+Max: 100
+Min: 50
+Original: 100, 50
+Sorted: 50, 100
+
+CASE 04
+INPUT: 0,100
+
+SCORE SUMMARY
+Valid Count: 2
+Invalid Count: 0
+Sum: 100
+Average: 50.00
+Max: 100
+Min: 0
+Original: 0, 100
+Sorted: 0, 100
+
+CASE 05
+INPUT: abc,xyz
+Invalid score: [abc]
+Invalid score: [xyz]
+No valid scores.
+
+CASE 06
+INPUT: 75, 82, 90
+
+SCORE SUMMARY
+Valid Count: 3
+Invalid Count: 0
+Sum: 247
+Average: 82.33
+Max: 90
+Min: 75
+Original: 75, 82, 90
+Sorted: 75, 82, 90
+
+CASE 07
+INPUT: 80,,90
+Invalid score: []
+
+SCORE SUMMARY
+Valid Count: 2
+Invalid Count: 1
+Sum: 170
+Average: 85.00
+Max: 90
+Min: 80
+Original: 80, 90
+Sorted: 80, 90
+
+CASE 08
+INPUT: 80,80,80
+
+SCORE SUMMARY
+Valid Count: 3
+Invalid Count: 0
+Sum: 240
+Average: 80.00
+Max: 80
+Min: 80
+Original: 80, 80, 80
+Sorted: 80, 80, 80
+
+CASE 09
+INPUT: 95
+
+SCORE SUMMARY
+Valid Count: 1
+Invalid Count: 0
+Sum: 95
+Average: 95.00
+Max: 95
+Min: 95
+Original: 95
+Sorted: 95
+
+CASE 10
+INPUT: (empty line)
+Invalid score: []
+No valid scores.

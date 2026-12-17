@@ -1,0 +1,9 @@
+Initial Count: 0
+Scores:
+Index 0: 75
+Index 1: 85
+Index 2: 82
+Index 3: 68
+Index 4: 90
+Index 5: 79
+Current Count: 6

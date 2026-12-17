@@ -1,0 +1,14 @@
+STUDENT SCORE PROCESSING
+Enter scores separated by commas.
+Scores: 75,82,abc,90,79
+Invalid score: [abc]
+
+SCORE SUMMARY
+Valid Count: 4
+Invalid Count: 1
+Sum: 326
+Average: 81.50
+Max: 90
+Min: 75
+Original: 75, 82, 90, 79
+Sorted: 75, 79, 82, 90

@@ -1,0 +1,9 @@
+Original: [  cs-34204  ]
+Normalized: CS34204
+Length: 7
+Contains 342: True
+Starts with CS: True
+Index of 342: 2
+Prefix: CS
+Number: 34204
+Match: True

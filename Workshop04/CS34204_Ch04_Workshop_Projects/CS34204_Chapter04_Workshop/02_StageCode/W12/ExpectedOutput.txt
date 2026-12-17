@@ -1,0 +1,7 @@
+Original Array:
+75 82 68 
+Converted Array:
+75 82 68 90 
+Original Length: 3
+List Count: 4
+Result Length: 4

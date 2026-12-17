@@ -1,0 +1,3 @@
+Count: 5
+Sum: 394
+Average: 78.80

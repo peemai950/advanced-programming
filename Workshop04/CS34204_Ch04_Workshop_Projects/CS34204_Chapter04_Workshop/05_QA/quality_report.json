@@ -1,0 +1,126 @@
+{
+  "framework": "net8.0",
+  "project_count": 16,
+  "stage_count": 14,
+  "time_minutes": 120,
+  "structure_checks": [
+    {
+      "project": "01_Starter",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "0c63a4b0745f573bccb6b1b24e7883317e067bb8b1ceaa5e40efcd5db58fe350"
+    },
+    {
+      "project": "02_StageCode/W02",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "7d9510500887d1fc73507a7cfa4f1350fdbd296b8d21f4907d495fa01db4c54e"
+    },
+    {
+      "project": "02_StageCode/W03",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "a004f231f8ae574c653c75d61b8de5423c75bc690aa63274ad591bd09e9b7006"
+    },
+    {
+      "project": "02_StageCode/W04",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "3a88179ba8dcde92e76cfc2f9615972759feef4f104a6e38cccfaf45cecd054a"
+    },
+    {
+      "project": "02_StageCode/W05",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "67124bc8e040c19452b435f4a25fad3efeea1b63968161efad7ecbd0345a0d14"
+    },
+    {
+      "project": "02_StageCode/W06",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "3bb33f9866631ccce9bde9b9f02d94dc6de55746143f5ac3004e7566870d89f6"
+    },
+    {
+      "project": "02_StageCode/W07",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "5189b58793214a87cdc1673276b20da862ac918efbff0d87cba2b0c7041fc965"
+    },
+    {
+      "project": "02_StageCode/W08",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "96cd78d2af4f35fdd785e86440b11d8737ad5646ab89cec3ab66ce8bda96c2ee"
+    },
+    {
+      "project": "02_StageCode/W09",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "4b51b071cd93aa56e9ede23c5d132228d7a9ee8d4b82d2dc3181317a6fc40f91"
+    },
+    {
+      "project": "02_StageCode/W10",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "93ea6b69553bf14dab76ae08002affb60f7681fc4761aac22441950d16bf83a6"
+    },
+    {
+      "project": "02_StageCode/W11",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "7cf77772fe8c6615ad92b39d30b1011d5fd7cdf8ab854c85c62b13fb0b85a087"
+    },
+    {
+      "project": "02_StageCode/W12",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "0483a7118c7e2e5cbbf06d3b72e7403653fb758ce46f49fd16a2d41a5c4dddf8"
+    },
+    {
+      "project": "02_StageCode/W13",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "1e18c448921254d9913493d9303ab6a8314ab0a9ce2cf5a25a54b6d65f77b6ab"
+    },
+    {
+      "project": "02_StageCode/W14",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "6dae33ccbe3131cd4e5557fe6008872ea8fed47faa214154c76a5bd472919b3c"
+    },
+    {
+      "project": "02_StageCode/W15",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "de8f179fc993afc00168bfdd2ece493390a204cc3c28a8b5888fe48bc224aec9"
+    },
+    {
+      "project": "03_Completed",
+      "structure": "PASS",
+      "compile": "NOT_RUN",
+      "expected_output": "PRESENT",
+      "sha256": "de8f179fc993afc00168bfdd2ece493390a204cc3c28a8b5888fe48bc224aec9"
+    }
+  ],
+  "w15_equals_completed": true,
+  "reference_case_count": 10,
+  "calculation_check": "Python reference calculation for W16; manual review of other examples",
+  "dotnet_sdk_available": false,
+  "csharp_build_run": "NOT_RUN",
+  "runtime_test_helper": "04_TestCases/verify.py"
+}

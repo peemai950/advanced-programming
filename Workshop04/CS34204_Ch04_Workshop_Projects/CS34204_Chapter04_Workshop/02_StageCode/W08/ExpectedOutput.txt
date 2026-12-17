@@ -1,0 +1,4 @@
+Rows: 2
+Columns: 3
+Student 1: 80 75 90 | Average: 81.67
+Student 2: 70 85 88 | Average: 81.00

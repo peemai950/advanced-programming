@@ -1,0 +1,82 @@
+[
+  {
+    "input": "75,82,68,90,79",
+    "valid_count": 5,
+    "invalid_count": 0,
+    "sum": 394,
+    "average": "78.80",
+    "expected_after_prompt": "\nSCORE SUMMARY\nValid Count: 5\nInvalid Count: 0\nSum: 394\nAverage: 78.80\nMax: 90\nMin: 68\nOriginal: 75, 82, 68, 90, 79\nSorted: 68, 75, 79, 82, 90"
+  },
+  {
+    "input": "80,90,abc,70",
+    "valid_count": 3,
+    "invalid_count": 1,
+    "sum": 240,
+    "average": "80.00",
+    "expected_after_prompt": "Invalid score: [abc]\n\nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 1\nSum: 240\nAverage: 80.00\nMax: 90\nMin: 70\nOriginal: 80, 90, 70\nSorted: 70, 80, 90"
+  },
+  {
+    "input": "100,105,-5,50",
+    "valid_count": 2,
+    "invalid_count": 2,
+    "sum": 150,
+    "average": "75.00",
+    "expected_after_prompt": "Invalid score: [105]\nInvalid score: [-5]\n\nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 2\nSum: 150\nAverage: 75.00\nMax: 100\nMin: 50\nOriginal: 100, 50\nSorted: 50, 100"
+  },
+  {
+    "input": "0,100",
+    "valid_count": 2,
+    "invalid_count": 0,
+    "sum": 100,
+    "average": "50.00",
+    "expected_after_prompt": "\nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 0\nSum: 100\nAverage: 50.00\nMax: 100\nMin: 0\nOriginal: 0, 100\nSorted: 0, 100"
+  },
+  {
+    "input": "abc,xyz",
+    "valid_count": 0,
+    "invalid_count": 2,
+    "sum": null,
+    "average": null,
+    "expected_after_prompt": "Invalid score: [abc]\nInvalid score: [xyz]\nNo valid scores."
+  },
+  {
+    "input": "75, 82, 90",
+    "valid_count": 3,
+    "invalid_count": 0,
+    "sum": 247,
+    "average": "82.33",
+    "expected_after_prompt": "\nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 0\nSum: 247\nAverage: 82.33\nMax: 90\nMin: 75\nOriginal: 75, 82, 90\nSorted: 75, 82, 90"
+  },
+  {
+    "input": "80,,90",
+    "valid_count": 2,
+    "invalid_count": 1,
+    "sum": 170,
+    "average": "85.00",
+    "expected_after_prompt": "Invalid score: []\n\nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 1\nSum: 170\nAverage: 85.00\nMax: 90\nMin: 80\nOriginal: 80, 90\nSorted: 80, 90"
+  },
+  {
+    "input": "80,80,80",
+    "valid_count": 3,
+    "invalid_count": 0,
+    "sum": 240,
+    "average": "80.00",
+    "expected_after_prompt": "\nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 0\nSum: 240\nAverage: 80.00\nMax: 80\nMin: 80\nOriginal: 80, 80, 80\nSorted: 80, 80, 80"
+  },
+  {
+    "input": "95",
+    "valid_count": 1,
+    "invalid_count": 0,
+    "sum": 95,
+    "average": "95.00",
+    "expected_after_prompt": "\nSCORE SUMMARY\nValid Count: 1\nInvalid Count: 0\nSum: 95\nAverage: 95.00\nMax: 95\nMin: 95\nOriginal: 95\nSorted: 95"
+  },
+  {
+    "input": "",
+    "valid_count": 0,
+    "invalid_count": 1,
+    "sum": null,
+    "average": null,
+    "expected_after_prompt": "Invalid score: []\nNo valid scores."
+  }
+]

@@ -1,0 +1,274 @@
+[
+  {
+    "project": "01_Starter",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Student Score Processing\n",
+    "expected": "Student Score Processing\n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W02",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Chapter 04 Workshop\n",
+    "expected": "Chapter 04 Workshop\n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W03",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Student Scores\nCount: 5\nIndex 0: 75\nIndex 1: 82\nIndex 2: 68\nIndex 3: 90\nIndex 4: 79\n",
+    "expected": "Student Scores\nCount: 5\nIndex 0: 75\nIndex 1: 82\nIndex 2: 68\nIndex 3: 90\nIndex 4: 79\n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W04",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Before: 68\nAfter: 85\nUpdated Scores:\n75\n82\n85\n90\n79\nCount: 5\n",
+    "expected": "Before: 68\nAfter: 85\nUpdated Scores:\n75\n82\n85\n90\n79\nCount: 5\n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W05",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Count: 5\nSum: 394\nAverage: 78.80\n",
+    "expected": "Count: 5\nSum: 394\nAverage: 78.80\n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W06",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Max: 90\nMin: 68\n",
+    "expected": "Max: 90\nMin: 68\n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W07",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Found at index 3\nOriginal:\n75 82 68 90 79 \nSorted:\n68 75 79 82 90 \n",
+    "expected": "Found at index 3\nOriginal:\n75 82 68 90 79 \nSorted:\n68 75 79 82 90 \n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W08",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Rows: 2\nColumns: 3\nStudent 1: 80 75 90 | Average: 81.67\nStudent 2: 70 85 88 | Average: 81.00\n",
+    "expected": "Rows: 2\nColumns: 3\nStudent 1: 80 75 90 | Average: 81.67\nStudent 2: 70 85 88 | Average: 81.00\n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W09",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Student 1: 80 75 90 | Average: 81.67\nStudent 2: 70 85 | Average: 77.50\nStudent 3: 88 92 78 84 | Average: 85.50\n",
+    "expected": "Student 1: 80 75 90 | Average: 81.67\nStudent 2: 70 85 | Average: 77.50\nStudent 3: 88 92 78 84 | Average: 85.50\n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W10",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Initial Count: 0\nScores:\nIndex 0: 75\nIndex 1: 85\nIndex 2: 82\nIndex 3: 68\nIndex 4: 90\nIndex 5: 79\nCurrent Count: 6\n",
+    "expected": "Initial Count: 0\nScores:\nIndex 0: 75\nIndex 1: 85\nIndex 2: 82\nIndex 3: 68\nIndex 4: 90\nIndex 5: 79\nCurrent Count: 6\n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W11",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Remove 68: True\nContains 90: True\nIndex of 90: 1\nCount: 3\nSorted Scores:\n79 82 90 \n",
+    "expected": "Remove 68: True\nContains 90: True\nIndex of 90: 1\nCount: 3\nSorted Scores:\n79 82 90 \n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W12",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Original Array:\n75 82 68 \nConverted Array:\n75 82 68 90 \nOriginal Length: 3\nList Count: 4\nResult Length: 4\n",
+    "expected": "Original Array:\n75 82 68 \nConverted Array:\n75 82 68 90 \nOriginal Length: 3\nList Count: 4\nResult Length: 4\n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W13",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Original: [  cs-34204  ]\nNormalized: CS34204\nLength: 7\nContains 342: True\nStarts with CS: True\nIndex of 342: 2\nPrefix: CS\nNumber: 34204\nMatch: True\n",
+    "expected": "Original: [  cs-34204  ]\nNormalized: CS34204\nLength: 7\nContains 342: True\nStarts with CS: True\nIndex of 342: 2\nPrefix: CS\nNumber: 34204\nMatch: True\n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W14",
+    "case": 1,
+    "status": "PASS",
+    "actual": "Separated Data:\n75\n82\n68\n90\n79\nConverted Scores:\n75 82 68 90 79 \nJoined: 75 | 82 | 68 | 90 | 79\n",
+    "expected": "Separated Data:\n75\n82\n68\n90\n79\nConverted Scores:\n75 82 68 90 79 \nJoined: 75 | 82 | 68 | 90 | 79\n",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W15",
+    "case": 1,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 5\nInvalid Count: 0\nSum: 394\nAverage: 78.80\nMax: 90\nMin: 68\nOriginal: 75, 82, 68, 90, 79\nSorted: 68, 75, 79, 82, 90\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 5\nInvalid Count: 0\nSum: 394\nAverage: 78.80\nMax: 90\nMin: 68\nOriginal: 75, 82, 68, 90, 79\nSorted: 68, 75, 79, 82, 90",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W15",
+    "case": 2,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: [abc]\n\nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 1\nSum: 240\nAverage: 80.00\nMax: 90\nMin: 70\nOriginal: 80, 90, 70\nSorted: 70, 80, 90\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: [abc]\n\nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 1\nSum: 240\nAverage: 80.00\nMax: 90\nMin: 70\nOriginal: 80, 90, 70\nSorted: 70, 80, 90",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W15",
+    "case": 3,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: [105]\nInvalid score: [-5]\n\nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 2\nSum: 150\nAverage: 75.00\nMax: 100\nMin: 50\nOriginal: 100, 50\nSorted: 50, 100\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: [105]\nInvalid score: [-5]\n\nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 2\nSum: 150\nAverage: 75.00\nMax: 100\nMin: 50\nOriginal: 100, 50\nSorted: 50, 100",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W15",
+    "case": 4,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 0\nSum: 100\nAverage: 50.00\nMax: 100\nMin: 0\nOriginal: 0, 100\nSorted: 0, 100\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 0\nSum: 100\nAverage: 50.00\nMax: 100\nMin: 0\nOriginal: 0, 100\nSorted: 0, 100",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W15",
+    "case": 5,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: [abc]\nInvalid score: [xyz]\nNo valid scores.\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: [abc]\nInvalid score: [xyz]\nNo valid scores.",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W15",
+    "case": 6,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 0\nSum: 247\nAverage: 82.33\nMax: 90\nMin: 75\nOriginal: 75, 82, 90\nSorted: 75, 82, 90\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 0\nSum: 247\nAverage: 82.33\nMax: 90\nMin: 75\nOriginal: 75, 82, 90\nSorted: 75, 82, 90",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W15",
+    "case": 7,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: []\n\nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 1\nSum: 170\nAverage: 85.00\nMax: 90\nMin: 80\nOriginal: 80, 90\nSorted: 80, 90\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: []\n\nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 1\nSum: 170\nAverage: 85.00\nMax: 90\nMin: 80\nOriginal: 80, 90\nSorted: 80, 90",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W15",
+    "case": 8,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 0\nSum: 240\nAverage: 80.00\nMax: 80\nMin: 80\nOriginal: 80, 80, 80\nSorted: 80, 80, 80\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 0\nSum: 240\nAverage: 80.00\nMax: 80\nMin: 80\nOriginal: 80, 80, 80\nSorted: 80, 80, 80",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W15",
+    "case": 9,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 1\nInvalid Count: 0\nSum: 95\nAverage: 95.00\nMax: 95\nMin: 95\nOriginal: 95\nSorted: 95\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 1\nInvalid Count: 0\nSum: 95\nAverage: 95.00\nMax: 95\nMin: 95\nOriginal: 95\nSorted: 95",
+    "stderr": ""
+  },
+  {
+    "project": "02_StageCode\\W15",
+    "case": 10,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: []\nNo valid scores.\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: []\nNo valid scores.",
+    "stderr": ""
+  },
+  {
+    "project": "03_Completed",
+    "case": 1,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 5\nInvalid Count: 0\nSum: 394\nAverage: 78.80\nMax: 90\nMin: 68\nOriginal: 75, 82, 68, 90, 79\nSorted: 68, 75, 79, 82, 90\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 5\nInvalid Count: 0\nSum: 394\nAverage: 78.80\nMax: 90\nMin: 68\nOriginal: 75, 82, 68, 90, 79\nSorted: 68, 75, 79, 82, 90",
+    "stderr": ""
+  },
+  {
+    "project": "03_Completed",
+    "case": 2,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: [abc]\n\nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 1\nSum: 240\nAverage: 80.00\nMax: 90\nMin: 70\nOriginal: 80, 90, 70\nSorted: 70, 80, 90\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: [abc]\n\nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 1\nSum: 240\nAverage: 80.00\nMax: 90\nMin: 70\nOriginal: 80, 90, 70\nSorted: 70, 80, 90",
+    "stderr": ""
+  },
+  {
+    "project": "03_Completed",
+    "case": 3,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: [105]\nInvalid score: [-5]\n\nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 2\nSum: 150\nAverage: 75.00\nMax: 100\nMin: 50\nOriginal: 100, 50\nSorted: 50, 100\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: [105]\nInvalid score: [-5]\n\nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 2\nSum: 150\nAverage: 75.00\nMax: 100\nMin: 50\nOriginal: 100, 50\nSorted: 50, 100",
+    "stderr": ""
+  },
+  {
+    "project": "03_Completed",
+    "case": 4,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 0\nSum: 100\nAverage: 50.00\nMax: 100\nMin: 0\nOriginal: 0, 100\nSorted: 0, 100\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 0\nSum: 100\nAverage: 50.00\nMax: 100\nMin: 0\nOriginal: 0, 100\nSorted: 0, 100",
+    "stderr": ""
+  },
+  {
+    "project": "03_Completed",
+    "case": 5,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: [abc]\nInvalid score: [xyz]\nNo valid scores.\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: [abc]\nInvalid score: [xyz]\nNo valid scores.",
+    "stderr": ""
+  },
+  {
+    "project": "03_Completed",
+    "case": 6,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 0\nSum: 247\nAverage: 82.33\nMax: 90\nMin: 75\nOriginal: 75, 82, 90\nSorted: 75, 82, 90\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 0\nSum: 247\nAverage: 82.33\nMax: 90\nMin: 75\nOriginal: 75, 82, 90\nSorted: 75, 82, 90",
+    "stderr": ""
+  },
+  {
+    "project": "03_Completed",
+    "case": 7,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: []\n\nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 1\nSum: 170\nAverage: 85.00\nMax: 90\nMin: 80\nOriginal: 80, 90\nSorted: 80, 90\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: []\n\nSCORE SUMMARY\nValid Count: 2\nInvalid Count: 1\nSum: 170\nAverage: 85.00\nMax: 90\nMin: 80\nOriginal: 80, 90\nSorted: 80, 90",
+    "stderr": ""
+  },
+  {
+    "project": "03_Completed",
+    "case": 8,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 0\nSum: 240\nAverage: 80.00\nMax: 80\nMin: 80\nOriginal: 80, 80, 80\nSorted: 80, 80, 80\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 3\nInvalid Count: 0\nSum: 240\nAverage: 80.00\nMax: 80\nMin: 80\nOriginal: 80, 80, 80\nSorted: 80, 80, 80",
+    "stderr": ""
+  },
+  {
+    "project": "03_Completed",
+    "case": 9,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 1\nInvalid Count: 0\nSum: 95\nAverage: 95.00\nMax: 95\nMin: 95\nOriginal: 95\nSorted: 95\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: \nSCORE SUMMARY\nValid Count: 1\nInvalid Count: 0\nSum: 95\nAverage: 95.00\nMax: 95\nMin: 95\nOriginal: 95\nSorted: 95",
+    "stderr": ""
+  },
+  {
+    "project": "03_Completed",
+    "case": 10,
+    "status": "PASS",
+    "actual": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: []\nNo valid scores.\n",
+    "expected": "STUDENT SCORE PROCESSING\nEnter scores separated by commas.\nScores: Invalid score: []\nNo valid scores.",
+    "stderr": ""
+  }
+]

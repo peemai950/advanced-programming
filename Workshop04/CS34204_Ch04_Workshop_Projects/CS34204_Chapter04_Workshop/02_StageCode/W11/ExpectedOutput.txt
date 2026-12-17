@@ -1,0 +1,6 @@
+Remove 68: True
+Contains 90: True
+Index of 90: 1
+Count: 3
+Sorted Scores:
+79 82 90 

@@ -1,0 +1,7 @@
+Student Scores
+Count: 5
+Index 0: 75
+Index 1: 82
+Index 2: 68
+Index 3: 90
+Index 4: 79

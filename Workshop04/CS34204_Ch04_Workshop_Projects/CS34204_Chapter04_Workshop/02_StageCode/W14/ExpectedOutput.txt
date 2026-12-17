@@ -1,0 +1,9 @@
+Separated Data:
+75
+82
+68
+90
+79
+Converted Scores:
+75 82 68 90 79 
+Joined: 75 | 82 | 68 | 90 | 79
