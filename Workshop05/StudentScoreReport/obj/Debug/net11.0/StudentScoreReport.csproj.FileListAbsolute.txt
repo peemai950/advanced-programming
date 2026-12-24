@@ -1,0 +1,16 @@
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\bin\Debug\net11.0\StudentScoreReport.exe
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\bin\Debug\net11.0\StudentScoreReport.deps.json
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\bin\Debug\net11.0\StudentScoreReport.runtimeconfig.json
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\bin\Debug\net11.0\StudentScoreReport.runtimeconfig.dev.json
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\bin\Debug\net11.0\StudentScoreReport.dll
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\bin\Debug\net11.0\StudentScoreReport.pdb
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.AssemblyInfoInputs.cache
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.AssemblyInfo.cs
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.csproj.CoreCompileInputs.cache
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.dll
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\obj\Debug\net11.0\refint\StudentScoreReport.dll
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.pdb
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.genruntimeconfig.cache
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\obj\Debug\net11.0\ref\StudentScoreReport.dll
+C:\Users\rogpe\OneDrive\Desktop\CS34204\Workshop05\StudentScoreReport\obj\Debug\net11.0\StudentS.8FEAF25C.Up2Date

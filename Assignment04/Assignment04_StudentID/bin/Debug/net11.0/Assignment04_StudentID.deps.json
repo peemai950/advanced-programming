@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Assignment04_StudentID/1.0.0": {
+        "runtime": {
+          "Assignment04_StudentID.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Assignment04_StudentID/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
